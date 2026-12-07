@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Pitchline</string>
+    <string name="nav_matches">Matches</string>
+    <string name="nav_news">News</string>
+    <string name="nav_leagues">Leagues</string>
+    <string name="nav_players">Stats</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="live_now">LIVE NOW</string>
+    <string name="sync_live">LIVE FEED</string>
+    <string name="sync_cached">MATCHDAY FEED</string>
+    <string name="refresh_scores">Refresh live scores</string>
+    <string name="all_competitions">All</string>
+    <string name="upcoming_fixtures">Upcoming</string>
+    <string name="completed_fixtures">Full-Time</string>
+    <string name="league_tables">League Tables</string>
+    <string name="tournament_brackets">Tournaments</string>
+    <string name="player_leaderboard">Player Leaders</string>
+    <string name="team_alerts_title">Team Alerts</string>
+    <string name="enable_notifications">Enable Push Alerts</string>
+    <string name="notifications_active">Matchday Push Alerts Active</string>
+    <string name="test_goal_alert">Send Test Goal Alert</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_refresh">Refresh</string>
+    <string name="cd_follow_team">Toggle team alerts</string>
+    <string name="cd_hero_banner">Featured football stadium banner</string>
+    <string name="cd_tactical_pitch">Tournament football on pitch</string>
+    <string name="cd_player_spotlight">Football player spotlight</string>
+</resources>
